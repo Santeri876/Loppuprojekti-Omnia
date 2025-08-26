@@ -1,0 +1,323 @@
+/* AineksenLisäys */
+body{
+    margin: 0;
+    padding: 0;
+}
+.sailio{
+    background-color: rgb(0, 162, 255);
+    height: 1000px;
+   
+}
+.sailio p {
+    text-align: center;
+    color:black
+}
+.sailio li{
+    list-style-type: armenian;
+    color: snow;
+}
+.ylavalikko {
+    background-color: green;
+    height: 100px;
+    text-align: center;
+}
+.ylavalikko a {
+    font-size: 19px;
+}
+.ylavalikko a:visited {
+   background-color: aqua;
+}
+.ylavalikko a:active {
+   background-color: aqua;
+}
+
+.otsikko{
+    color:blue;
+   text-align: center;
+}
+
+.lisaa{
+    text-align: center;
+ 
+}
+.lisaa input {
+    font-size: 20px;
+}
+.lisaa button{
+    font-size: 20px;
+}
+.lisatyt h2 {
+    text-align: center;
+    color: black;
+    font:  200px;
+    font-family: 'Courier New', Courier, monospace;
+}
+@media only screen and (max-width: 600px) {
+  .otsikko  {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+  }
+  .sailio p{
+    color: rgb(2, 94, 39);
+    font-size: 20px;
+  }
+  .sailio {
+    background: brown;
+  }
+}
+/* rekisteriröinti */
+.ylävalikko1{
+    background-color: gray;
+    height: 100px;
+    text-align: center;
+}
+.ylävalikko1 a{
+    font-size: 19px;
+    
+}
+.otsikko1{
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.rekisterirointi{
+    background-color: rgb(0, 162, 255);;
+    height: 1000px;
+    padding: 50px;
+    
+}
+.rekisterirointi p {
+    text-align: center;
+}
+.rekisteri {
+    text-align: center;
+}
+.rekisteri input{
+    
+    font-size: 15px;
+}
+.rekisteri a{
+    color:aquamarine;
+    font-size: 20px;
+}
+.rekisteri a:link{
+    color: blueviolet;
+}
+.rekisteri a:visited{
+    background-color: brown;
+}
+.rekisteri a:active{
+    background-color: bisque;
+    color: blue;
+}
+@media only screen and (max-width: 600px) {
+ .ylävalikko1{
+    background-color:brown ;
+ }
+ .rekisterirointi{
+    background-color: aquamarine;
+ }
+ .rekisteri a{
+    color:white;
+    font-size: 20px;
+}
+.rekisterirointi p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*Tietosuoja */
+
+}
+.ylavalikko3{
+    background-color: aqua;
+    height: 100px;
+}
+.ylavalikko3 a{
+    font-size: 19px;
+    color: cadetblue;
+}
+.tietosuoja{
+    background-color: rgb(129, 242, 104);
+    text-align: center;
+
+}
+.tietosuoja p{
+    text-align: center;
+}
+.tietosuoja h2{
+    text-align: center;
+}
+.tietosuoja h1{
+    text-align: center;
+}
+#linkki {
+    text-align: center;
+}
+@media only screen and (max-width: 600px) {
+.tietosuoja{
+    background-color: gray;
+}
+#linkki a:visited{
+    color: aqua;
+    background-color: blue;
+}
+}
+/*Reseptin_lisäys ja ehdotus*/
+.ylavalikko5{
+    background-color: lime;
+    height: 100px;
+   
+}
+.ylavalikko5 a {
+    font-size: 19px;
+}
+.ylavalikko5 a:visited {
+   color: blueviolet;
+}
+.resepti{
+    background-color: gray;
+    height: 1000px;
+    text-align: center;
+    padding-bottom: 50px;
+}
+@media only screen and (max-width: 500px) {
+    .resepti{
+        background-color: beige;
+    }
+    .ylavalikko5{
+        background-color:cyan;
+    }
+}
+/* Haku drinkki*/
+.ylavalikko9{
+    background-color: aqua;
+    height: 100px;
+}
+.ylavalikko9 a {
+    font-size: 19px;
+}
+.ylavalikko9 a:active {
+   color: bisque;
+}
+.haut{
+    background-color: gray;
+    height: 1000px;
+}
+.haut{
+    text-align: center;
+}
+.haku{
+    text-align: center;
+}
+
+@media only screen and (max-width: 500px) {
+    .ylavalikko9{
+        background-color: blanchedalmond ;
+    }
+    .haut{
+        background-color:limegreen;
+    }
+    .haut{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 20px;
+    }
+}
+/* poista drinkki*/
+.ylavalikko10{
+    background-color: aquamarine;
+    height: 100px;
+}
+.ylavalikko10 a{
+    font-size: 19px;
+}
+.poista{
+    background-color: beige;
+    height: 1000px;
+    text-align: center;
+}
+#otsikko22{
+    text-align: center;
+}
+@media only screen and (max-width: 500px) {
+    .ylavalikko10{
+        background-color: rgb(187, 125, 32) ;
+    }
+    .poista{
+        background-color:cyan;
+    }
+    #otsikko{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 20px;
+    }
+}
+
+/* Reseptin hyväksyminen */
+
+
+/* Kayttajan poisto*/
+.ylavalikko15{
+    background-color: blanchedalmond;
+    height: 100px;
+}
+.ylavalikko15{
+    font-size: 19px;
+}
+.kayttajanP{
+    background-color: aquamarine;
+    height: 1000px;
+    text-align: center;
+}
+@media only screen and (max-width: 500px) {
+    .ylavalikko15{
+    background-color:blue
+}
+.kayttajanP{
+    background-color: beige;
+}
+}
+
+/* Hyvaksy */
+.hyvaksyminen{
+    background-color: antiquewhite;
+    height: 1000px;
+    text-align: center;
+}
+.ylavalikko12 a{
+    font-size: 19px;
+}
+.ylavalikko12{
+    background-color: aquamarine;
+    height: 100px;
+}
+@media only screen and (max-width: 500px) {
+  .hyvaksyminen{
+    background-color: gold;
+}
+.ylavalikko12{
+    background-color: sandybrown;
+    
+}
+.ylavalikko12 a:hover{
+    background-color: azure;
+    color: blue;
+    font-size: 20px;
+}
+}
+/*login */
+.ylavalikoitua{
+    background-color:greenyellow ;
+    height: 100px;
+}
+.kirjautuminen{
+    background-color: antiquewhite;
+    height: 1000px;
+    text-align: center;
+}
+@media only screen and (max-width: 500px) {
+ .kirjautuminen{
+    background-color: brown;
+}
+}
+
